@@ -1,27 +1,9 @@
-# Web Design Homework - Web Visualization Dashboard (Latitude)
+# A city-by-city look at latitude and weather
 
-## Background
+I built this dashboard so a reader could move from a pattern in a chart to the individual city records behind it. The [comparison page](comparison.html) puts temperature, humidity, cloud cover, and wind speed side by side. Each plot opens a page with a closer look.
 
-Data is more powerful when we share it with others! Let's take what we've learned about HTML and CSS to create a dashboard showing off the analysis we've done.
+In the [547-city dataset](Resources/cities.csv), the latitude–maximum temperature correlation is about −0.73 north of the equator and +0.83 south of it. In both halves of this sample, cities farther from the equator tended to be cooler.
 
-![Images/landingResize.png](Images/landingResize.png)
+![Maximum temperature by city latitude](Resources/assets/images/Fig1.png)
 
-### Before You Begin
-
-1. Create a new repository for this project called `Web-Design-Challenge`. **Do not add this homework to an existing repository**.
-
-2. Clone the new repository to your computer.
-
-3. Inside your local git repository, add your **html** files, as well as your **assets**, **Resources** and **visualizations** folders. Your `index.html` should be the landing page that the user first sees.
-
-4. Push the above changes to GitHub or GitLab.
-
-5. Deploy to GitHub Pages. 
-
-## Latitude - Latitude Analysis Dashboard with Attitude
-
-For this homework we'll be creating a visualization dashboard website using visualizations we've created in a past assignment. Specifically, we'll be plotting [weather data](Resources/cities.csv).
-
-In building this dashboard, we'll create individual pages for each plot and a means by which we can navigate between them. These pages will contain the visualizations and their corresponding explanations. We'll also have a landing page, a page where we can see a comparison of all of the plots, and another page where we can view the data used to build them.
-
-For the anlysis, analyst obtained training from bootcamp. The bootcamp assisted with training in web development. Analyst has oe year experiecnce in web developing. 
+Download the repository and open `index.html` in a browser. Choose **Comparison** to see the four plots together or **Data** to inspect the observations. The dashboard uses static HTML, CSS, and saved charts.
